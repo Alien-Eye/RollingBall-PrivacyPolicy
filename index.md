@@ -2,6 +2,8 @@
 layout: default
 ---
 
+#Under Construction
+
 # Privacy Policy for Balance Ball 2
 Last updated: [March 2, 2026]
 
